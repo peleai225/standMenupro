@@ -1,9 +1,8 @@
 import Link from 'next/link'
 import { MessageCircle } from 'lucide-react'
 
-// Remplace le numéro par le vrai numéro WhatsApp de MenuPro
 const WA_URL =
-  'https://wa.me/2250700000000?text=Bonjour%20MenuPro%2C%20je%20veux%20des%20infos%20sur%20l%27offre%20Stand'
+  'https://wa.me/2250501862640?text=Bonjour%20MenuPro%2C%20je%20veux%20des%20infos%20sur%20l%27offre%20Stand'
 
 export function WhatsappFloat() {
   return (
